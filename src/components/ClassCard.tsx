@@ -7,7 +7,7 @@ interface ClassCardProps {
   title: string;
   description: string;
   duration: string;
-  difficulty: "Beginner" | "Intermediate" | "Advanced";
+  difficulty: "Beginner" | "Intermediate" | "Advanced" | "Todos los niveles";
   image: string;
   students?: number;
 }
@@ -17,6 +17,7 @@ const ClassCard = ({ title, description, duration, difficulty, image, students }
     Beginner: "bg-secondary/20 text-secondary-foreground",
     Intermediate: "bg-accent/20 text-accent-foreground",
     Advanced: "bg-primary/20 text-primary-foreground",
+    "Todos los niveles": "bg-secondary/20 text-secondary-foreground",
   };
 
   return (

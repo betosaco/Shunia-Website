@@ -4,72 +4,71 @@ import ClassCard from "@/components/ClassCard";
 
 import hathaImage from "@/assets/hatha-yoga.jpg";
 import vinyasaImage from "@/assets/vinyasa-yoga.jpg";
-import powerImage from "@/assets/power-yoga.jpg";
 import meditationImage from "@/assets/meditation.jpg";
 
 const Classes = () => {
   const allClasses = [
     {
-      title: "Hatha Yoga",
-      description: "Gentle practice focusing on basic poses and breathing techniques. Perfect for beginners or those seeking a slower-paced class.",
-      duration: "60 min",
+      title: "Kundalini Yoga Básico",
+      description: "Clase introductoria perfecta para principiantes. Aprende kriyas fundamentales, pranayama y meditación.",
+      duration: "90 min",
       difficulty: "Beginner" as const,
       image: hathaImage,
       students: 234,
     },
     {
-      title: "Vinyasa Flow",
-      description: "Dynamic sequences linking breath with movement. Build strength, flexibility, and mindfulness through flowing transitions.",
-      duration: "75 min",
-      difficulty: "Intermediate" as const,
+      title: "Sadhana Matutino",
+      description: "Práctica temprana para despertar tu energía vital. Incluye kriyas dinámicas y meditación profunda.",
+      duration: "120 min",
+      difficulty: "Todos los niveles" as const,
       image: vinyasaImage,
       students: 189,
     },
     {
-      title: "Power Yoga",
-      description: "Intense workout combining strength, flexibility, and cardio. Challenge yourself with advanced poses and sequences.",
-      duration: "90 min",
-      difficulty: "Advanced" as const,
-      image: powerImage,
-      students: 156,
-    },
-    {
-      title: "Meditation & Mindfulness",
-      description: "Cultivate inner peace through guided meditation and breathing exercises. Reduce stress and enhance mental clarity.",
-      duration: "45 min",
-      difficulty: "Beginner" as const,
+      title: "Meditación y Pranayama",
+      description: "Sesión enfocada en técnicas de respiración y meditación para calmar la mente y elevar la consciencia.",
+      duration: "60 min",
+      difficulty: "Todos los niveles" as const,
       image: meditationImage,
       students: 312,
     },
     {
-      title: "Morning Energizer",
-      description: "Start your day with energizing flows designed to awaken your body and mind. Perfect morning routine for all levels.",
-      duration: "60 min",
+      title: "Kriyas de Sanación",
+      description: "Secuencias específicas diseñadas para la sanación física, mental y emocional a través del Kundalini Yoga.",
+      duration: "90 min",
+      difficulty: "Intermediate" as const,
+      image: hathaImage,
+      students: 156,
+    },
+    {
+      title: "Yoga para el Estrés",
+      description: "Técnicas de Kundalini Yoga para manejar el estrés cotidiano y encontrar paz interior.",
+      duration: "75 min",
       difficulty: "Beginner" as const,
       image: vinyasaImage,
       students: 267,
     },
     {
-      title: "Restorative Yoga",
-      description: "Gentle, relaxing practice using props to support the body. Ideal for recovery, stress relief, and deep relaxation.",
-      duration: "75 min",
-      difficulty: "Beginner" as const,
-      image: hathaImage,
+      title: "Chakra Balancing",
+      description: "Trabaja con los siete chakras principales para equilibrar tu energía vital y alcanzar armonía.",
+      duration: "90 min",
+      difficulty: "Intermediate" as const,
+      image: meditationImage,
       students: 198,
     },
     {
-      title: "Core & Balance",
-      description: "Focus on building core strength and improving balance. Enhance stability and develop a strong foundation.",
-      duration: "60 min",
-      difficulty: "Intermediate" as const,
-      image: powerImage,
+      title: "Kundalini Avanzado",
+      description: "Para practicantes experimentados. Kriyas intensas y meditaciones profundas para transformación avanzada.",
+      duration: "120 min",
+      difficulty: "Advanced" as const,
+      image: hathaImage,
       students: 145,
     },
     {
-      title: "Flexibility Flow",
-      description: "Dedicated practice for improving flexibility and range of motion. Deepen your stretches safely and effectively.",
-      duration: "60 min",
-      difficulty: "Intermediate" as const,
+      title: "Yoga Restaurativo",
+      description: "Práctica suave y relajante para restaurar el sistema nervioso y promover la sanación profunda.",
+      duration: "75 min",
+      difficulty: "Todos los niveles" as const,
       image: vinyasaImage,
       students: 176,
     },
@@ -78,15 +77,15 @@ const Classes = () => {
   return (
     <div className="min-h-screen">
       <Navbar />
-      
+
       {/* Hero Section */}
       <section className="pt-32 pb-16 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto animate-fade-in">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Classes</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6">Nuestras Clases</h1>
             <p className="text-xl text-muted-foreground">
-              Discover the perfect class for your journey. From gentle beginnings to advanced practices, 
-              we offer sessions designed for every level and goal.
+              Descubre la clase perfecta para tu viaje. Desde prácticas suaves hasta sesiones
+              intensas, ofrecemos Kundalini Yoga para todos los niveles.
             </p>
           </div>
         </div>
@@ -97,8 +96,8 @@ const Classes = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
             {allClasses.map((classItem, index) => (
-              <div 
-                key={index} 
+              <div
+                key={index}
                 className="animate-slide-up"
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
@@ -113,23 +112,24 @@ const Classes = () => {
       <section className="py-20 bg-primary text-primary-foreground">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-4xl font-bold mb-6">Live & Recorded Sessions</h2>
+            <h2 className="text-4xl font-bold mb-6">Practica con Nosotros</h2>
             <p className="text-lg text-primary-foreground/90 mb-8">
-              Premium members get access to live interactive sessions plus our entire library 
-              of recorded classes. Practice anytime, anywhere, at your own pace.
+              Nuestras clases de Kundalini Yoga están diseñadas para guiarte en tu transformación
+              personal. Cada sesión combina kriyas, pranayama, meditación y mantras para despertar
+              tu energía vital y elevar tu consciencia.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
               <div className="animate-fade-in">
-                <div className="text-4xl font-bold mb-2">50+</div>
-                <div className="text-primary-foreground/80">Live Classes Monthly</div>
+                <div className="text-4xl font-bold mb-2">20+</div>
+                <div className="text-primary-foreground/80">Clases Semanales</div>
               </div>
               <div className="animate-fade-in" style={{ animationDelay: '0.1s' }}>
-                <div className="text-4xl font-bold mb-2">200+</div>
-                <div className="text-primary-foreground/80">Recorded Sessions</div>
+                <div className="text-4xl font-bold mb-2">450+</div>
+                <div className="text-primary-foreground/80">Estudiantes Activos</div>
               </div>
               <div className="animate-fade-in" style={{ animationDelay: '0.2s' }}>
-                <div className="text-4xl font-bold mb-2">24/7</div>
-                <div className="text-primary-foreground/80">Access Anytime</div>
+                <div className="text-4xl font-bold mb-2">15+</div>
+                <div className="text-primary-foreground/80">Años de Experiencia</div>
               </div>
             </div>
           </div>

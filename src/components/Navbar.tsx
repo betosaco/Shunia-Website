@@ -8,12 +8,15 @@ const Navbar = () => {
   const location = useLocation();
 
   const navLinks = [
-    { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
-    { name: "Classes", path: "/classes" },
-    { name: "Pricing", path: "/pricing" },
-    { name: "Gallery", path: "/gallery" },
-    { name: "Contact", path: "/contact" },
+    { name: "Inicio", path: "/" },
+    { name: "Formación", path: "/training" },
+    { name: "Clases", path: "/classes" },
+    { name: "Talleres", path: "/workshops" },
+    { name: "Cursos", path: "/courses" },
+    { name: "Asociación Cultural", path: "/cultural-association" },
+    { name: "FAQ", path: "/faq" },
+    { name: "Blog", path: "/blog" },
+    { name: "Contacto", path: "/contact" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
@@ -24,7 +27,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="font-heading text-2xl font-bold text-primary">
-            Serenity Yoga
+            Shunia
           </Link>
 
           {/* Desktop Navigation */}
@@ -33,9 +36,8 @@ const Navbar = () => {
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium transition-colors hover:text-primary ${
-                  isActive(link.path) ? "text-primary" : "text-foreground/70"
-                }`}
+                className={`text-sm font-medium transition-colors hover:text-primary ${isActive(link.path) ? "text-primary" : "text-foreground/70"
+                  }`}
               >
                 {link.name}
               </Link>
@@ -69,9 +71,8 @@ const Navbar = () => {
                 key={link.path}
                 to={link.path}
                 onClick={() => setIsOpen(false)}
-                className={`block py-2 text-sm font-medium transition-colors hover:text-primary ${
-                  isActive(link.path) ? "text-primary" : "text-foreground/70"
-                }`}
+                className={`block py-2 text-sm font-medium transition-colors hover:text-primary ${isActive(link.path) ? "text-primary" : "text-foreground/70"
+                  }`}
               >
                 {link.name}
               </Link>

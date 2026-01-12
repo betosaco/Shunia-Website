@@ -5,30 +5,30 @@ import instructorImage from "@/assets/instructor.jpg";
 
 const About = () => {
   const certifications = [
-    "200-Hour RYT Certified",
-    "Advanced Vinyasa Specialist",
-    "Meditation & Mindfulness Coach",
-    "Prenatal Yoga Certified",
+    "Profesores certificados por KRI (Kundalini Research Institute, USA)",
+    "Entrenadores de la ATA (Aquarian Trainers Academy de KRI)",
+    "Más de 15 años enseñando Kundalini Yoga",
+    "Escuela pionera de Kundalini Yoga en el Perú",
   ];
 
   const achievements = [
-    { icon: Users, label: "500+ Students", value: "Taught" },
-    { icon: Award, label: "10+ Years", value: "Experience" },
-    { icon: Heart, label: "10,000+ Hours", value: "Practice" },
-    { icon: Star, label: "4.9/5", value: "Rating" },
+    { icon: Users, label: "500+ Estudiantes", value: "Formados" },
+    { icon: Award, label: "15+ Años", value: "de Experiencia" },
+    { icon: Heart, label: "Escuela Pionera", value: "en Perú" },
+    { icon: Star, label: "Certificación", value: "KRI & ATA" },
   ];
 
   return (
     <div className="min-h-screen">
       <Navbar />
-      
+
       {/* Hero Section */}
       <section className="pt-32 pb-16 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto animate-fade-in">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Meet Your Instructor</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6">Nuestros Fundadores</h1>
             <p className="text-xl text-muted-foreground">
-              Dedicated to guiding you on your journey to wellness, balance, and inner peace
+              Kirpal Kaur & Livtar Singh - Pioneros del Kundalini Yoga en el Perú
             </p>
           </div>
         </div>
@@ -41,28 +41,33 @@ const About = () => {
             <div className="animate-fade-in">
               <img
                 src={instructorImage}
-                alt="Yoga instructor profile"
+                alt="Kirpal Kaur & Livtar Singh"
                 className="rounded-2xl shadow-[var(--shadow-soft)] w-full max-w-md mx-auto"
               />
             </div>
             <div className="space-y-6 animate-slide-up">
-              <h2 className="text-4xl font-bold">About Maya Patel</h2>
+              <h2 className="text-4xl font-bold">Kirpal Kaur & Livtar Singh</h2>
               <p className="text-lg text-foreground/80">
-                With over a decade of dedicated practice and teaching, I've had the privilege of 
-                guiding thousands of students on their yoga journey. My approach blends traditional 
-                wisdom with modern wellness science to create a transformative experience.
+                Fundadores y directores de Shunia, la escuela pionera de Kundalini Yoga en el Perú.
+                Con más de 15 años de experiencia, hemos dedicado nuestras vidas a compartir esta
+                milenaria ciencia con pureza y devoción.
               </p>
               <p className="text-lg text-foreground/80">
-                I believe yoga is more than just physical poses—it's a holistic practice that 
-                nurtures the mind, body, and spirit. Whether you're a complete beginner or an 
-                experienced practitioner, my classes are designed to meet you where you are.
+                Luego de experimentar estas poderosas enseñanzas en nosotros mismos, las que
+                produjeron un profundo cambio que transformó nuestra forma de percibir y vivir
+                la vida, nos comprometimos a difundir el Kundalini Yoga con autenticidad y dedicación.
+              </p>
+              <p className="text-lg text-foreground/80">
+                Desde la escuela, hemos guiado a cientos de estudiantes en su camino hacia el
+                bienestar y la transformación personal, compartiendo la tecnología ancestral del
+                Kundalini Yoga tal como fue enseñada por Yogi Bhajan.
               </p>
               <div className="pt-4">
-                <h3 className="text-2xl font-semibold mb-4">Certifications</h3>
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                <h3 className="text-2xl font-semibold mb-4">Credenciales</h3>
+                <ul className="grid grid-cols-1 gap-3">
                   {certifications.map((cert, index) => (
-                    <li key={index} className="flex items-center gap-2">
-                      <div className="w-2 h-2 bg-primary rounded-full"></div>
+                    <li key={index} className="flex items-start gap-2">
+                      <div className="w-2 h-2 bg-primary rounded-full mt-2"></div>
                       <span>{cert}</span>
                     </li>
                   ))}
@@ -80,8 +85,8 @@ const About = () => {
             {achievements.map((achievement, index) => {
               const Icon = achievement.icon;
               return (
-                <div 
-                  key={index} 
+                <div
+                  key={index}
                   className="text-center animate-fade-in"
                   style={{ animationDelay: `${index * 0.1}s` }}
                 >
@@ -100,28 +105,31 @@ const About = () => {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl font-bold text-center mb-12 animate-fade-in">
-              My Teaching Philosophy
+              Nuestra Filosofía de Enseñanza
             </h2>
             <div className="space-y-8">
               <div className="p-8 rounded-xl bg-muted/30 animate-slide-up">
-                <h3 className="text-2xl font-semibold mb-4">Mindful Movement</h3>
+                <h3 className="text-2xl font-semibold mb-4">Pureza y Devoción</h3>
                 <p className="text-foreground/80">
-                  Every practice is an opportunity to connect with yourself. I emphasize 
-                  mindful movement that honors your body's unique capabilities and limitations.
+                  Compartimos las enseñanzas del Kundalini Yoga tal como fueron transmitidas
+                  por Yogi Bhajan, manteniendo la pureza de esta tecnología ancestral y
+                  enseñando con profunda devoción y respeto.
                 </p>
               </div>
               <div className="p-8 rounded-xl bg-muted/30 animate-slide-up" style={{ animationDelay: '0.1s' }}>
-                <h3 className="text-2xl font-semibold mb-4">Breath as Foundation</h3>
+                <h3 className="text-2xl font-semibold mb-4">Transformación Personal</h3>
                 <p className="text-foreground/80">
-                  The breath is the bridge between body and mind. Through pranayama and 
-                  conscious breathing, we unlock deeper levels of awareness and peace.
+                  Creemos en el poder transformador del Kundalini Yoga. Nuestra misión es
+                  guiar a cada estudiante en su viaje personal hacia el bienestar, la
+                  consciencia y la realización de su máximo potencial.
                 </p>
               </div>
               <div className="p-8 rounded-xl bg-muted/30 animate-slide-up" style={{ animationDelay: '0.2s' }}>
-                <h3 className="text-2xl font-semibold mb-4">Community & Support</h3>
+                <h3 className="text-2xl font-semibold mb-4">Comunidad y Apoyo</h3>
                 <p className="text-foreground/80">
-                  Yoga is a journey best shared. I cultivate a warm, inclusive environment 
-                  where everyone feels welcome, supported, and empowered to grow.
+                  Cultivamos una comunidad cálida e inclusiva donde cada persona se siente
+                  bienvenida, apoyada y empoderada para crecer. El yoga es un viaje que se
+                  enriquece cuando se comparte con otros.
                 </p>
               </div>
             </div>

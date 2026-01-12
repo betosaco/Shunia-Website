@@ -19,25 +19,25 @@ const Hero = () => {
       <div className="container mx-auto px-4 z-10 text-white">
         <div className="max-w-2xl animate-fade-in">
           <h1 className="font-heading text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Transform Your Mind & Body with Every Breath
+            Descubre el Poder del Kundalini Yoga
           </h1>
           <p className="text-lg md:text-xl mb-8 text-white/90 font-light">
-            Join a community of wellness seekers. Experience the power of yoga through live sessions, 
-            expert guidance, and a journey towards inner peace.
+            Únete a la escuela pionera de Kundalini Yoga en el Perú. Transforma tu vida a través de
+            esta milenaria ciencia con pureza y devoción, guiado por instructores certificados por KRI.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link to="/pricing">
+            <Link to="/training">
               <Button size="lg" variant="secondary" className="w-full sm:w-auto">
-                Start Your Journey
+                Comienza tu Formación
               </Button>
             </Link>
             <Link to="/classes">
-              <Button 
-                size="lg" 
-                variant="outline" 
+              <Button
+                size="lg"
+                variant="outline"
                 className="w-full sm:w-auto bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20"
               >
-                Explore Classes
+                Explora Clases
               </Button>
             </Link>
           </div>

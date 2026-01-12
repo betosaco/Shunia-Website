@@ -12,30 +12,30 @@ import vinyasaImage from "@/assets/vinyasa-yoga.jpg";
 import powerImage from "@/assets/power-yoga.jpg";
 
 const Index = () => {
-  const featuredClasses = [
+  const featuredOfferings = [
     {
-      title: "Hatha Yoga",
-      description: "Gentle practice focusing on basic poses and breathing techniques",
-      duration: "60 min",
-      difficulty: "Beginner" as const,
+      title: "Formación",
+      description: "Programa de formación para instructores de Kundalini Yoga Nivel 1 certificado por KRI",
+      duration: "200 horas",
+      difficulty: "Todos los niveles" as const,
       image: hathaImage,
-      students: 234,
+      students: 150,
     },
     {
-      title: "Vinyasa Flow",
-      description: "Dynamic sequences linking breath with movement",
-      duration: "75 min",
-      difficulty: "Intermediate" as const,
+      title: "Talleres",
+      description: "Profundiza y expande tu conocimiento del Kundalini Yoga con talleres especializados",
+      duration: "Variable",
+      difficulty: "Todos los niveles" as const,
       image: vinyasaImage,
-      students: 189,
+      students: 320,
     },
     {
-      title: "Power Yoga",
-      description: "Intense workout combining strength, flexibility, and cardio",
+      title: "Clases",
+      description: "Practica con nosotros en clases regulares de Kundalini Yoga para todos los niveles",
       duration: "90 min",
-      difficulty: "Advanced" as const,
+      difficulty: "Todos los niveles" as const,
       image: powerImage,
-      students: 156,
+      students: 450,
     },
   ];
 
@@ -63,23 +63,23 @@ const Index = () => {
   const benefits = [
     {
       icon: Heart,
-      title: "Holistic Wellness",
-      description: "Improve physical and mental health through mindful practice",
+      title: "Bienestar Holístico",
+      description: "Mejora tu salud física y mental a través de la práctica consciente del Kundalini Yoga",
     },
     {
       icon: Users,
-      title: "Community",
-      description: "Join a supportive community of like-minded individuals",
+      title: "Comunidad",
+      description: "Únete a una comunidad de apoyo de practicantes comprometidos con su transformación",
     },
     {
       icon: Award,
-      title: "Expert Guidance",
-      description: "Learn from certified instructors with years of experience",
+      title: "Instructores Certificados",
+      description: "Aprende con instructores certificados por KRI y entrenadores de la ATA",
     },
     {
       icon: TrendingUp,
-      title: "Track Progress",
-      description: "Monitor your journey with personalized analytics",
+      title: "Transformación Personal",
+      description: "Experimenta un profundo cambio que transformará tu forma de percibir y vivir la vida",
     },
   ];
 
@@ -92,22 +92,22 @@ const Index = () => {
       <section className="py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h2 className="text-4xl font-bold mb-4">Featured Classes</h2>
+            <h2 className="text-4xl font-bold mb-4">Nuestros Servicios</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Explore our most popular yoga sessions designed for all skill levels
+              Descubre nuestras ofertas de Kundalini Yoga diseñadas para transformar tu vida
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {featuredClasses.map((classItem, index) => (
+            {featuredOfferings.map((offering, index) => (
               <div key={index} className="animate-slide-up" style={{ animationDelay: `${index * 0.1}s` }}>
-                <ClassCard {...classItem} />
+                <ClassCard {...offering} />
               </div>
             ))}
           </div>
           <div className="text-center mt-12">
             <Link to="/classes">
               <Button size="lg" variant="outline">
-                View All Classes
+                Ver Todas las Clases
               </Button>
             </Link>
           </div>
@@ -118,9 +118,9 @@ const Index = () => {
       <section className="py-20 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h2 className="text-4xl font-bold mb-4">Why Choose Serenity Yoga?</h2>
+            <h2 className="text-4xl font-bold mb-4">¿Por Qué Elegir Shunia?</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Experience transformative benefits that go beyond the mat
+              Experimenta los beneficios transformadores del Kundalini Yoga con la escuela pionera en el Perú
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -148,9 +148,9 @@ const Index = () => {
       <section className="py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12 animate-fade-in">
-            <h2 className="text-4xl font-bold mb-4">What Our Students Say</h2>
+            <h2 className="text-4xl font-bold mb-4">Lo Que Dicen Nuestros Estudiantes</h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Join thousands of satisfied students on their wellness journey
+              Únete a cientos de estudiantes satisfechos en su viaje de bienestar
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -168,25 +168,25 @@ const Index = () => {
         <div className="container mx-auto px-4 text-center">
           <div className="max-w-3xl mx-auto animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
-              Begin Your Transformation Today
+              Comienza Tu Transformación Hoy
             </h2>
             <p className="text-lg mb-8 text-primary-foreground/90">
-              Join our community and start your journey towards a healthier, more balanced life.
-              First 7 days are completely free.
+              Únete a nuestra comunidad y comienza tu viaje hacia una vida más saludable y equilibrada
+              a través del Kundalini Yoga.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link to="/pricing">
+              <Link to="/training">
                 <Button size="lg" variant="secondary" className="w-full sm:w-auto">
-                  View Pricing Plans
+                  Ver Programas de Formación
                 </Button>
               </Link>
               <Link to="/contact">
-                <Button 
-                  size="lg" 
-                  variant="outline" 
+                <Button
+                  size="lg"
+                  variant="outline"
                   className="w-full sm:w-auto bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20"
                 >
-                  Contact Us
+                  Contáctanos
                 </Button>
               </Link>
             </div>

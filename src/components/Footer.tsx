@@ -8,9 +8,9 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="space-y-4">
-            <h3 className="font-heading text-2xl font-bold">Serenity Yoga</h3>
+            <h3 className="font-heading text-2xl font-bold">Shunia</h3>
             <p className="text-sm text-primary-foreground/80">
-              Transform your mind and body with every breath.
+              Escuela pionera de Kundalini Yoga en el Perú
             </p>
             <div className="flex space-x-4">
               <a href="#" className="hover:text-secondary transition-colors" aria-label="Instagram">
@@ -30,26 +30,26 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold mb-4">Quick Links</h4>
+            <h4 className="font-semibold mb-4">Enlaces Rápidos</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link to="/about" className="hover:text-secondary transition-colors">
-                  About Us
+                <Link to="/cultural-association" className="hover:text-secondary transition-colors">
+                  Asociación Cultural
+                </Link>
+              </li>
+              <li>
+                <Link to="/training" className="hover:text-secondary transition-colors">
+                  Formación
                 </Link>
               </li>
               <li>
                 <Link to="/classes" className="hover:text-secondary transition-colors">
-                  Classes
-                </Link>
-              </li>
-              <li>
-                <Link to="/pricing" className="hover:text-secondary transition-colors">
-                  Pricing
+                  Clases
                 </Link>
               </li>
               <li>
                 <Link to="/contact" className="hover:text-secondary transition-colors">
-                  Contact
+                  Contacto
                 </Link>
               </li>
             </ul>
@@ -57,45 +57,44 @@ const Footer = () => {
 
           {/* Resources */}
           <div>
-            <h4 className="font-semibold mb-4">Resources</h4>
+            <h4 className="font-semibold mb-4">Recursos</h4>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link to="/dashboard" className="hover:text-secondary transition-colors">
-                  My Dashboard
+                <Link to="/workshops" className="hover:text-secondary transition-colors">
+                  Talleres
                 </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-secondary transition-colors">
+                <Link to="/courses" className="hover:text-secondary transition-colors">
+                  Cursos
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog" className="hover:text-secondary transition-colors">
                   Blog
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-secondary transition-colors">
-                  FAQs
-                </a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-secondary transition-colors">
-                  Privacy Policy
-                </a>
+                <Link to="/faq" className="hover:text-secondary transition-colors">
+                  Preguntas Frecuentes
+                </Link>
               </li>
             </ul>
           </div>
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold mb-4">Contact</h4>
+            <h4 className="font-semibold mb-4">Contacto</h4>
             <ul className="space-y-2 text-sm text-primary-foreground/80">
-              <li>123 Wellness Street</li>
-              <li>Mumbai, India 400001</li>
+              <li>Lima, Perú</li>
               <li className="pt-2">
-                <a href="tel:+919876543210" className="hover:text-secondary transition-colors">
-                  +91 9XXXXXXXXX
+                <a href="tel:+51999999999" className="hover:text-secondary transition-colors">
+                  +51 999 999 999
                 </a>
               </li>
               <li>
-                <a href="mailto:tushardogra19@gmail.com" className="hover:text-secondary transition-colors">
-                  hello@example.com
+                <a href="mailto:info@shunia.lat" className="hover:text-secondary transition-colors">
+                  info@shunia.lat
                 </a>
               </li>
             </ul>
@@ -103,8 +102,8 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center text-sm text-primary-foreground/60">
-          <p>&copy; {new Date().getFullYear()} Serenity Yoga. All rights reserved.</p>
-          <p>Developed by <a href="https://www.linkedin.com/in/tushar-dogra-55b687240/" className="hover:text-secondary transition-colors">Tushar Dogra</a></p>
+          <p>&copy; {new Date().getFullYear()} Shunia. Todos los derechos reservados.</p>
+          <p>Desarrollado por <a href="https://www.linkedin.com/in/tushar-dogra-55b687240/" className="hover:text-secondary transition-colors">Tushar Dogra</a></p>
         </div>
       </div>
     </footer>
